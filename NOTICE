@@ -1,0 +1,12 @@
+Simply-MQTT
+Copyright (c) 2025 Ferdinand Tonby-Strandborg
+
+This software uses components of the following libraries:
+
+Eclipse Paho MQTT C Library
+Licensed under the Eclipse Distribution License v1.0
+https://github.com/eclipse-paho/paho.mqtt.cpp
+
+Eclipse Paho MQTT C++ Library
+Licensed under the Eclipse Distribution License v1.0
+https://github.com/eclipse-paho/paho.mqtt.c
